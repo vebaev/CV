@@ -1,11 +1,11 @@
 {
   "authorId": "12789511400",
-  "updatedAt": "2026-11-30T09:45:22.943Z",
+  "updatedAt": "2026-12-01T17:16:31.595Z",
   "source": "Elsevier Scopus APIs",
   "metrics": {
     "hIndex": 17,
-    "citations": 1321,
-    "documents": 61
+    "citations": 1322,
+    "documents": 63
   },
   "publications": [
     {
@@ -14,6 +14,24 @@
       "year": 2026,
       "journal": "BMC Genomics",
       "doi": "10.1186/s12864-026-12851-3",
+      "citations": 0,
+      "type": "Article"
+    },
+    {
+      "title": "Integrating Phenotypic Testing, Targeted PCR and Long-Read Genomics in Staphylococcus aureus: Defining the Scope of Genotype–Phenotype Concordance",
+      "authors": "Ivan Iliev, Galina Yahubyan, Elena Apostolova, Mariyana Gozmanova, Lena Ilieva, Velizar Gochev, Todorka Petrova, Vesselin Baev",
+      "year": 2026,
+      "journal": "Microorganisms",
+      "doi": "10.3390/microorganisms14112436",
+      "citations": 0,
+      "type": "Article"
+    },
+    {
+      "title": "Eggsplorer: Galaxy Tool for Interactive Exploration of eggNOG-Mapper Functional Annotations of Bacterial Genomes",
+      "authors": "Vesselin Baev",
+      "year": 2026,
+      "journal": "Current Issues in Molecular Biology",
+      "doi": "10.3390/cimb48111239",
       "citations": 0,
       "type": "Article"
     },
@@ -419,7 +437,7 @@
       "year": 2015,
       "journal": "Plant Physiology and Biochemistry",
       "doi": "10.1016/j.plaphy.2014.12.022",
-      "citations": 115,
+      "citations": 116,
       "type": "Article"
     },
     {
