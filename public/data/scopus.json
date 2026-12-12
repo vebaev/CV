@@ -1,10 +1,10 @@
 {
   "authorId": "12789511400",
-  "updatedAt": "2026-12-11T16:18:09.644Z",
+  "updatedAt": "2026-12-12T15:32:03.070Z",
   "source": "Elsevier Scopus APIs",
   "metrics": {
     "hIndex": 17,
-    "citations": 1323,
+    "citations": 1324,
     "documents": 63
   },
   "publications": [
@@ -419,7 +419,7 @@
       "year": 2017,
       "journal": "RNA Technologies",
       "doi": "10.1007/978-3-319-55520-1_3",
-      "citations": 5,
+      "citations": 6,
       "type": "Book Chapter"
     },
     {
