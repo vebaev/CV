@@ -1,10 +1,10 @@
 {
   "authorId": "12789511400",
-  "updatedAt": "2026-12-13T14:21:25.752Z",
+  "updatedAt": "2026-12-14T15:30:53.671Z",
   "source": "Elsevier Scopus APIs",
   "metrics": {
     "hIndex": 17,
-    "citations": 1324,
+    "citations": 1326,
     "documents": 63
   },
   "publications": [
@@ -149,7 +149,7 @@
       "year": 2025,
       "journal": "Human Reproduction Open",
       "doi": "10.1093/hropen/hoaf010",
-      "citations": 23,
+      "citations": 24,
       "type": "Article"
     },
     {
@@ -320,7 +320,7 @@
       "year": 2021,
       "journal": "Cancers",
       "doi": "10.3390/cancers13225663",
-      "citations": 9,
+      "citations": 10,
       "type": "Article"
     },
     {
