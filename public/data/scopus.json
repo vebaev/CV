@@ -1,6 +1,6 @@
 {
   "authorId": "12789511400",
-  "updatedAt": "2026-12-16T12:15:50.554Z",
+  "updatedAt": "2026-12-16T14:32:17.906Z",
   "source": "Elsevier Scopus APIs",
   "metrics": {
     "hIndex": 17,
@@ -9,13 +9,14 @@
   },
   "publications": [
     {
-      "title": "Menstrual cycle-dependent expression of tRNA-derived fragments in healthy human endometrium and uterine fluid-derived extracellular vesicles",
-      "authors": "Apostol Apostolov, Mladen Naydenov, Kristiyana Kambareva, Amruta D. S. Pathare, Merli Saare, Alberto Sola-Leyva, Andres Salumets, Vesselin Baev, Galina Yahubyan",
+      "title": "Eggsplorer: Galaxy Tool for Interactive Exploration of eggNOG-Mapper Functional Annotations of Bacterial Genomes",
+      "authors": "Vesselin Baev",
       "year": 2026,
-      "journal": "BMC Genomics",
-      "doi": "10.1186/s12864-026-12851-3",
+      "journal": "Current Issues in Molecular Biology",
+      "doi": "10.3390/cimb48111239",
       "citations": 0,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2026-11-17"
     },
     {
       "title": "Integrating Phenotypic Testing, Targeted PCR and Long-Read Genomics in Staphylococcus aureus: Defining the Scope of Genotype–Phenotype Concordance",
@@ -24,16 +25,8 @@
       "journal": "Microorganisms",
       "doi": "10.3390/microorganisms14112436",
       "citations": 0,
-      "type": "Article"
-    },
-    {
-      "title": "Eggsplorer: Galaxy Tool for Interactive Exploration of eggNOG-Mapper Functional Annotations of Bacterial Genomes",
-      "authors": "Vesselin Baev",
-      "year": 2026,
-      "journal": "Current Issues in Molecular Biology",
-      "doi": "10.3390/cimb48111239",
-      "citations": 0,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2026-10-23"
     },
     {
       "title": "BGC-XPLORER: Exploring Biosynthetic Gene Clusters with Gene-Level Functional Annotation and AI-Assisted Summarization",
@@ -42,7 +35,8 @@
       "journal": "Current Issues in Molecular Biology",
       "doi": "10.3390/cimb48101091",
       "citations": 0,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2026-10-21"
     },
     {
       "title": "PROBEAT: PRObiotic Bacterial gEnome Analysis Toolkit",
@@ -51,16 +45,18 @@
       "journal": "Current Issues in Molecular Biology",
       "doi": "10.3390/cimb48080811",
       "citations": 0,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2026-08-11"
     },
     {
-      "title": "Potential of Fermented Food-Derived Lactiplantibacillus Cell-Free Supernatants to Control Staphylococcus aureus Growth and Biofilm Development",
-      "authors": "Lena Ilieva, Vesselin Baev, Mariana Marhova, Galina Yahubyan, Elena Apostolova, Mariyana Gozmanova, Velizar Gochev, Tsvetelina Paunova-Krasteva, Tsvetozara Damyanova, Sonya Kostadinova, Miroslava Gocheva, Ivan Iliev",
+      "title": "Menstrual cycle-dependent expression of tRNA-derived fragments in healthy human endometrium and uterine fluid-derived extracellular vesicles",
+      "authors": "Apostol Apostolov, Mladen Naydenov, Kristiyana Kambareva, Amruta D. S. Pathare, Merli Saare, Alberto Sola-Leyva, Andres Salumets, Vesselin Baev, Galina Yahubyan",
       "year": 2026,
-      "journal": "International Journal of Molecular Sciences",
-      "doi": "10.3390/ijms27020760",
-      "citations": 3,
-      "type": "Article"
+      "journal": "BMC Genomics",
+      "doi": "10.1186/s12864-026-12851-3",
+      "citations": 0,
+      "type": "Article",
+      "publishedOnline": "2026-04-14"
     },
     {
       "title": "A Metagenomic Comparison of the Colostrum Microbiome in Bulgarian Mothers by Delivery Mode: A Pilot Study",
@@ -69,7 +65,18 @@
       "journal": "Microorganisms",
       "doi": "10.3390/microorganisms14010184",
       "citations": 1,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2026-01-14"
+    },
+    {
+      "title": "Potential of Fermented Food-Derived Lactiplantibacillus Cell-Free Supernatants to Control Staphylococcus aureus Growth and Biofilm Development",
+      "authors": "Lena Ilieva, Vesselin Baev, Mariana Marhova, Galina Yahubyan, Elena Apostolova, Mariyana Gozmanova, Velizar Gochev, Tsvetelina Paunova-Krasteva, Tsvetozara Damyanova, Sonya Kostadinova, Miroslava Gocheva, Ivan Iliev",
+      "year": 2026,
+      "journal": "International Journal of Molecular Sciences",
+      "doi": "10.3390/ijms27020760",
+      "citations": 3,
+      "type": "Article",
+      "publishedOnline": "2026-01-12"
     },
     {
       "title": "MicroRNA repertoire and responses of Hypnum cupressiforme to a heavy metal-enriched urban environment",
@@ -87,7 +94,8 @@
       "journal": "Microorganisms",
       "doi": "10.3390/microorganisms13102352",
       "citations": 0,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2025-10-14"
     },
     {
       "title": "Unveiling the Petunia hybrida Virome: Metatranscriptomic Profiling from the Bulgarian Market and In Vitro Cultures",
@@ -96,16 +104,8 @@
       "journal": "Plants",
       "doi": "10.3390/plants14162597",
       "citations": 0,
-      "type": "Article"
-    },
-    {
-      "title": "Using Moss Walls for Air Quality Monitoring: Extending Their Utility Beyond Traditional Green Infrastructure",
-      "authors": "Gana Gecheva, Zhana Petkova, Stoyan Damyanov, Deyana Georgieva, Vesselin Baev, Mariyana Gozmanova, Elena Apostolova-Kuzova, Galina Yahubyan",
-      "year": 2025,
-      "journal": "International Journal of Plant Biology",
-      "doi": "10.3390/ijpb16020044",
-      "citations": 4,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2025-08-21"
     },
     {
       "title": "Small RNA Landscape of Platelet Dust: Platelet-Derived Extracellular Vesicles from Patients with Non-Small-Cell Lung Cancer",
@@ -114,7 +114,8 @@
       "journal": "Non Coding RNA",
       "doi": "10.3390/ncrna11030038",
       "citations": 1,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2025-05-07"
     },
     {
       "title": "Viral and Viroid Communities in Peach Cultivars Grown in Bulgaria",
@@ -123,7 +124,18 @@
       "journal": "Horticulturae",
       "doi": "10.3390/horticulturae11050503",
       "citations": 1,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2025-05-07"
+    },
+    {
+      "title": "Using Moss Walls for Air Quality Monitoring: Extending Their Utility Beyond Traditional Green Infrastructure",
+      "authors": "Gana Gecheva, Zhana Petkova, Stoyan Damyanov, Deyana Georgieva, Vesselin Baev, Mariyana Gozmanova, Elena Apostolova-Kuzova, Galina Yahubyan",
+      "year": 2025,
+      "journal": "International Journal of Plant Biology",
+      "doi": "10.3390/ijpb16020044",
+      "citations": 4,
+      "type": "Article",
+      "publishedOnline": "2025-04-14"
     },
     {
       "title": "Bioinformatics Research in Bacterial Genomics and Metagenomics",
@@ -132,16 +144,8 @@
       "journal": "Current Issues in Molecular Biology",
       "doi": "10.3390/cimb47040258",
       "citations": 5,
-      "type": "Editorial"
-    },
-    {
-      "title": "Combinatorial Analysis of miRNAs and tRNA Fragments as Potential Biomarkers for Cancer Patients in Liquid Biopsies",
-      "authors": "Ilias Glogovitis, Silvia D’Ambrosi, Mafalda Antunes-Ferreira, Monica Chiogna, Galina Yahubyan, Vesselin Baev, Thomas Wurdinger, Danijela Koppers-Lalic",
-      "year": 2025,
-      "journal": "Non Coding RNA",
-      "doi": "10.3390/ncrna11010017",
-      "citations": 3,
-      "type": "Article"
+      "type": "Editorial",
+      "publishedOnline": "2025-04-08"
     },
     {
       "title": "Multi-omics analysis of uterine fluid extracellular vesicles reveals a resemblance with endometrial tissue across the menstrual cycle: biological and translational insights",
@@ -150,7 +154,18 @@
       "journal": "Human Reproduction Open",
       "doi": "10.1093/hropen/hoaf010",
       "citations": 24,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2025-02-24"
+    },
+    {
+      "title": "Combinatorial Analysis of miRNAs and tRNA Fragments as Potential Biomarkers for Cancer Patients in Liquid Biopsies",
+      "authors": "Ilias Glogovitis, Silvia D’Ambrosi, Mafalda Antunes-Ferreira, Monica Chiogna, Galina Yahubyan, Vesselin Baev, Thomas Wurdinger, Danijela Koppers-Lalic",
+      "year": 2025,
+      "journal": "Non Coding RNA",
+      "doi": "10.3390/ncrna11010017",
+      "citations": 3,
+      "type": "Article",
+      "publishedOnline": "2025-02-14"
     },
     {
       "title": "Characterization and Probiotic Potential of Levilactobacillus brevis DPL5: A Novel Strain Isolated from Human Breast Milk with Antimicrobial Properties Against Biofilm-Forming Staphylococcus aureus",
@@ -159,7 +174,8 @@
       "journal": "Microorganisms",
       "doi": "10.3390/microorganisms13010160",
       "citations": 14,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2025-01-14"
     },
     {
       "title": "An AI-powered knowledge base for scientific abstracts: a case study on environmental DNA (eDNA) in biomonitoring",
@@ -177,34 +193,8 @@
       "journal": "Current Issues in Molecular Biology",
       "doi": "10.3390/cimb46090554",
       "citations": 0,
-      "type": "Article"
-    },
-    {
-      "title": "Endometrial Proliferative Phase-Centered View of Transcriptome Dynamics across the Menstrual Cycle",
-      "authors": "Apostol Apostolov, Mladen Naydenov, Aive Kalinina, Maria Nikolova, Merli Saare, Elina Aleksejeva, Nadezhda Milova, Antoan Milov, Andres Salumets, Vesselin Baev, Galina Yahubyan",
-      "year": 2024,
-      "journal": "International Journal of Molecular Sciences",
-      "doi": "10.3390/ijms25105320",
-      "citations": 5,
-      "type": "Article"
-    },
-    {
-      "title": "Exploring the Metatranscriptome of Bacterial Communities of Two Moss Species Thriving in Different Environments—Terrestrial and Aquatic",
-      "authors": "Vesselin Baev, Gana Gecheva, Elena Apostolova, Mariyana Gozmanova, Galina Yahubyan",
-      "year": 2024,
-      "journal": "Plants",
-      "doi": "10.3390/plants13091210",
-      "citations": 11,
-      "type": "Article"
-    },
-    {
-      "title": "Exploring the Genomic Landscape of Bacillus paranthracis PUMB_17 as a Proficient Phosphatidylcholine-Specific Phospholipase C Producer",
-      "authors": "Vesselin Baev, Ivan Iliev, Yordan Stefanov, Marinela Tsankova, Mariana Marhova, Elena Apostolova, Mariyana Gozmanova, Galina Yahubyan, Sonya Kostadinova",
-      "year": 2024,
-      "journal": "Current Issues in Molecular Biology",
-      "doi": "10.3390/cimb46030158",
-      "citations": 4,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2024-08-24"
     },
     {
       "title": "Aging promotes accumulation of senescent and multiciliated cells in human endometrial epithelium",
@@ -213,7 +203,38 @@
       "journal": "Human Reproduction Open",
       "doi": "10.1093/hropen/hoae048",
       "citations": 29,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2024-08-12"
+    },
+    {
+      "title": "Endometrial Proliferative Phase-Centered View of Transcriptome Dynamics across the Menstrual Cycle",
+      "authors": "Apostol Apostolov, Mladen Naydenov, Aive Kalinina, Maria Nikolova, Merli Saare, Elina Aleksejeva, Nadezhda Milova, Antoan Milov, Andres Salumets, Vesselin Baev, Galina Yahubyan",
+      "year": 2024,
+      "journal": "International Journal of Molecular Sciences",
+      "doi": "10.3390/ijms25105320",
+      "citations": 5,
+      "type": "Article",
+      "publishedOnline": "2024-05-13"
+    },
+    {
+      "title": "Exploring the Metatranscriptome of Bacterial Communities of Two Moss Species Thriving in Different Environments—Terrestrial and Aquatic",
+      "authors": "Vesselin Baev, Gana Gecheva, Elena Apostolova, Mariyana Gozmanova, Galina Yahubyan",
+      "year": 2024,
+      "journal": "Plants",
+      "doi": "10.3390/plants13091210",
+      "citations": 11,
+      "type": "Article",
+      "publishedOnline": "2024-04-26"
+    },
+    {
+      "title": "Exploring the Genomic Landscape of Bacillus paranthracis PUMB_17 as a Proficient Phosphatidylcholine-Specific Phospholipase C Producer",
+      "authors": "Vesselin Baev, Ivan Iliev, Yordan Stefanov, Marinela Tsankova, Mariana Marhova, Elena Apostolova, Mariyana Gozmanova, Galina Yahubyan, Sonya Kostadinova",
+      "year": 2024,
+      "journal": "Current Issues in Molecular Biology",
+      "doi": "10.3390/cimb46030158",
+      "citations": 4,
+      "type": "Article",
+      "publishedOnline": "2024-03-14"
     },
     {
       "title": "Illuminating the Genomic Landscape of Lactiplantibacillus plantarum PU3—A Novel Probiotic Strain Isolated from Human Breast Milk, Explored through Nanopore Sequencing",
@@ -222,43 +243,8 @@
       "journal": "Microorganisms",
       "doi": "10.3390/microorganisms11102440",
       "citations": 15,
-      "type": "Article"
-    },
-    {
-      "title": "Liquid Biopsy: Current Status and Future Perspectives",
-      "authors": "Vesselin Baev, Danijela Koppers-Lalic, Bruno Costa-Silva",
-      "year": 2023,
-      "journal": "Cancers",
-      "doi": "10.3390/cancers15123205",
-      "citations": 12,
-      "type": "Editorial"
-    },
-    {
-      "title": "The Fascinating World of Plant Non-Coding RNAs",
-      "authors": "Vesselin Baev, Andreas Gisel, Ivan Minkov",
-      "year": 2023,
-      "journal": "International Journal of Molecular Sciences",
-      "doi": "10.3390/ijms241210341",
-      "citations": 4,
-      "type": "Editorial"
-    },
-    {
-      "title": "16S-rRNA-Based Metagenomic Profiling of the Bacterial Communities in Traditional Bulgarian Sourdoughs",
-      "authors": "Vesselin Baev, Elena Apostolova, Velitchka Gotcheva, Miglena Koprinarova, Maria Papageorgiou, João Miguel Rocha, Galina Yahubyan, Angel Angelov",
-      "year": 2023,
-      "journal": "Microorganisms",
-      "doi": "10.3390/microorganisms11030803",
-      "citations": 11,
-      "type": "Article"
-    },
-    {
-      "title": "Identification of Bulgarian Sourdough Microbiota by Metagenomic Approach Using Three Commercially Available DNA Extraction Protocols",
-      "authors": "Ivelina Vassileva, Vesselin Baev, Galina Yahubyan, Elena Apostolova-Kuzova, Angel Angelov, Miglena Koprinarova",
-      "year": 2023,
-      "journal": "Food Technology and Biotechnology",
-      "doi": "10.17113/ftb.61.01.23.7796",
-      "citations": 6,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2023-09-28"
     },
     {
       "title": "Effects of sourdough on rheological properties of dough, quality characteristics and staling time of wholemeal wheat croissants",
@@ -267,7 +253,48 @@
       "journal": "Italian Journal of Food Science",
       "doi": "10.15586/IJFS.V35I3.2385",
       "citations": 11,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2023-08-29"
+    },
+    {
+      "title": "The Fascinating World of Plant Non-Coding RNAs",
+      "authors": "Vesselin Baev, Andreas Gisel, Ivan Minkov",
+      "year": 2023,
+      "journal": "International Journal of Molecular Sciences",
+      "doi": "10.3390/ijms241210341",
+      "citations": 4,
+      "type": "Editorial",
+      "publishedOnline": "2023-06-19"
+    },
+    {
+      "title": "Liquid Biopsy: Current Status and Future Perspectives",
+      "authors": "Vesselin Baev, Danijela Koppers-Lalic, Bruno Costa-Silva",
+      "year": 2023,
+      "journal": "Cancers",
+      "doi": "10.3390/cancers15123205",
+      "citations": 12,
+      "type": "Editorial",
+      "publishedOnline": "2023-06-15"
+    },
+    {
+      "title": "16S-rRNA-Based Metagenomic Profiling of the Bacterial Communities in Traditional Bulgarian Sourdoughs",
+      "authors": "Vesselin Baev, Elena Apostolova, Velitchka Gotcheva, Miglena Koprinarova, Maria Papageorgiou, João Miguel Rocha, Galina Yahubyan, Angel Angelov",
+      "year": 2023,
+      "journal": "Microorganisms",
+      "doi": "10.3390/microorganisms11030803",
+      "citations": 11,
+      "type": "Article",
+      "publishedOnline": "2023-03-21"
+    },
+    {
+      "title": "Identification of Bulgarian Sourdough Microbiota by Metagenomic Approach Using Three Commercially Available DNA Extraction Protocols",
+      "authors": "Ivelina Vassileva, Vesselin Baev, Galina Yahubyan, Elena Apostolova-Kuzova, Angel Angelov, Miglena Koprinarova",
+      "year": 2023,
+      "journal": "Food Technology and Biotechnology",
+      "doi": "10.17113/ftb.61.01.23.7796",
+      "citations": 6,
+      "type": "Article",
+      "publishedOnline": "2023-02-07"
     },
     {
       "title": "The Dynamics of miR-449a/c Expression during Uterine Cycles Are Associated with Endometrial Development",
@@ -276,16 +303,8 @@
       "journal": "Biology",
       "doi": "10.3390/biology12010055",
       "citations": 9,
-      "type": "Article"
-    },
-    {
-      "title": "Bacterial diversity and physiological activity of lettuce (Lactuca sativa) rhizosphere under bio-organic greenhouse management strategies",
-      "authors": "I. Iliev, E. Apostolova, N. Hadjieva, K. Kostadinov, S. Filipov, S. Kostadinova, V. Baev, M. Gozmanova",
-      "year": 2022,
-      "journal": "International Journal of Environmental Science and Technology",
-      "doi": "10.1007/s13762-021-03831-z",
-      "citations": 5,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2022-12-29"
     },
     {
       "title": "The Multiverse of Plant Small RNAs: How Can We Explore It?",
@@ -294,7 +313,8 @@
       "journal": "International Journal of Molecular Sciences",
       "doi": "10.3390/ijms23073979",
       "citations": 10,
-      "type": "Review"
+      "type": "Review",
+      "publishedOnline": "2022-04-02"
     },
     {
       "title": "Coupling miR/isomiR and mRNA Expression Signatures Unveils New Molecular Layers of Endometrial Receptivity",
@@ -303,7 +323,8 @@
       "journal": "Life",
       "doi": "10.3390/life11121391",
       "citations": 16,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2021-12-11"
     },
     {
       "title": "Transcriptome analysis reveals dynamic cultivar-dependent patterns of gene expression in potato spindle tuber viroid-infected pepper",
@@ -312,7 +333,18 @@
       "journal": "Plants",
       "doi": "10.3390/plants10122687",
       "citations": 9,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2021-12-07"
+    },
+    {
+      "title": "Bacterial diversity and physiological activity of lettuce (Lactuca sativa) rhizosphere under bio-organic greenhouse management strategies",
+      "authors": "I. Iliev, E. Apostolova, N. Hadjieva, K. Kostadinov, S. Filipov, S. Kostadinova, V. Baev, M. Gozmanova",
+      "year": 2022,
+      "journal": "International Journal of Environmental Science and Technology",
+      "doi": "10.1007/s13762-021-03831-z",
+      "citations": 5,
+      "type": "Article",
+      "publishedOnline": "2021-12-03"
     },
     {
       "title": "Mirgalaxy: Galaxy‐based framework for interactive analysis of microrna and isomir sequencing data",
@@ -321,7 +353,18 @@
       "journal": "Cancers",
       "doi": "10.3390/cancers13225663",
       "citations": 10,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2021-11-12"
+    },
+    {
+      "title": "Analysis of the Complete Mitochondrial Genome Sequence of the Resurrection Plant Haberlea Rhodopensis",
+      "authors": "Vesselin Baev, Zdravka Ivanova, Galina Yahubyan, Valentina Toneva, Elena Apostolova, Georgi Minkov, Ivan Minkov",
+      "year": 2021,
+      "journal": "Acta Biochimica Polonica",
+      "doi": "10.18388/abp.2020_5555",
+      "citations": 7,
+      "type": "Article",
+      "publishedOnline": "2021-05-12"
     },
     {
       "title": "MicroRNA expression dynamics reshape the cultivar-specific response of pepper (Capsicum annuum L.) to potato spindle tuber viroid (PSTVd) infection",
@@ -333,22 +376,14 @@
       "type": "Article"
     },
     {
-      "title": "Analysis of the Complete Mitochondrial Genome Sequence of the Resurrection Plant Haberlea Rhodopensis",
-      "authors": "Vesselin Baev, Zdravka Ivanova, Galina Yahubyan, Valentina Toneva, Elena Apostolova, Georgi Minkov, Ivan Minkov",
-      "year": 2021,
-      "journal": "Acta Biochimica Polonica",
-      "doi": "10.18388/abp.2020_5555",
-      "citations": 7,
-      "type": "Article"
-    },
-    {
       "title": "Isomirs–hidden soldiers in the mirna regulatory army, and how to find them?",
       "authors": "Ilias Glogovitis, Galina Yahubyan, Thomas Würdinger, Danijela Koppers-Lalic, Vesselin Baev",
       "year": 2021,
       "journal": "Biomolecules",
       "doi": "10.3390/biom11010041",
       "citations": 18,
-      "type": "Review"
+      "type": "Review",
+      "publishedOnline": "2020-12-30"
     },
     {
       "title": "MicroRNA profiling the resurrection plant haberlea rhodopensis unveils essential regulators of survival under severe drought",
@@ -357,7 +392,8 @@
       "journal": "Biologia Plantarum",
       "doi": "10.32615/bp.2020.062",
       "citations": 5,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2020-08-10"
     },
     {
       "title": "Metagenomic analysis of the microbial community structure in protected wetlands in the Maritza River Basin",
@@ -366,16 +402,8 @@
       "journal": "Biotechnology and Biotechnological Equipment",
       "doi": "10.1080/13102818.2019.1697364",
       "citations": 13,
-      "type": "Article"
-    },
-    {
-      "title": "Transposon-associated polymorphisms of stress-responsive gene promoters in selected accessions of Arabidopsis thaliana",
-      "authors": "Mladen Naydenov, Nadezhda Gospodinova, Elena Apostolova, Nikolaj Anachkov, Vesselin Baev, Mariyana Gozmanova, Ivan Minkov, Galina Yahubyan",
-      "year": 2018,
-      "journal": "Acta Biochimica Polonica",
-      "doi": "10.18388/abp.2017_1590",
-      "citations": 3,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2019-11-29"
     },
     {
       "title": "LoopRNA – Java module for RNA structure annotation",
@@ -384,25 +412,18 @@
       "journal": "Comptes Rendus De L Academie Bulgare Des Sciences",
       "doi": "10.7546/CRABS.2018.09.08",
       "citations": 0,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2018-09-28"
     },
     {
-      "title": "Metagenomic profiling of the microbial freshwater communities in two Bulgarian reservoirs",
-      "authors": "Ivan Iliev, Galina Yahubyan, Mariana Marhova, Elena Apostolova, Mariyana Gozmanova, Gana Gecheva, Sonya Kostadinova, Angelina Ivanova, Vesselin Baev",
-      "year": 2017,
-      "journal": "Journal of Basic Microbiology",
-      "doi": "10.1002/jobm.201700137",
-      "citations": 21,
-      "type": "Article"
-    },
-    {
-      "title": "Chloroplast genome analysis of resurrection tertiary relict Haberlea rhodopensis highlights genes important for desiccation stress response",
-      "authors": "Zdravka Ivanova, Gaurav Sablok, Evelina Daskalova, Gergana Zahmanova, Elena Apostolova, Galina Yahubyan, Vesselin Baev",
-      "year": 2017,
-      "journal": "Frontiers in Plant Science",
-      "doi": "10.3389/fpls.2017.00204",
-      "citations": 123,
-      "type": "Article"
+      "title": "Transposon-associated polymorphisms of stress-responsive gene promoters in selected accessions of Arabidopsis thaliana",
+      "authors": "Mladen Naydenov, Nadezhda Gospodinova, Elena Apostolova, Nikolaj Anachkov, Vesselin Baev, Mariyana Gozmanova, Ivan Minkov, Galina Yahubyan",
+      "year": 2018,
+      "journal": "Acta Biochimica Polonica",
+      "doi": "10.18388/abp.2017_1590",
+      "citations": 3,
+      "type": "Article",
+      "publishedOnline": "2018-08-27"
     },
     {
       "title": "Erratum to: Growing Diversity of Plant MicroRNAs and MIR-Derived Small RNAs (Plant Epigenetics, RNA Technologies, 10.1007/978-3-319-55520-1_3)",
@@ -411,7 +432,18 @@
       "journal": "RNA Technologies",
       "doi": "10.1007/978-3-319-55520-1_26",
       "citations": 0,
-      "type": "Erratum"
+      "type": "Erratum",
+      "publishedOnline": "2017-06-11"
+    },
+    {
+      "title": "Metagenomic profiling of the microbial freshwater communities in two Bulgarian reservoirs",
+      "authors": "Ivan Iliev, Galina Yahubyan, Mariana Marhova, Elena Apostolova, Mariyana Gozmanova, Gana Gecheva, Sonya Kostadinova, Angelina Ivanova, Vesselin Baev",
+      "year": 2017,
+      "journal": "Journal of Basic Microbiology",
+      "doi": "10.1002/jobm.201700137",
+      "citations": 21,
+      "type": "Article",
+      "publishedOnline": "2017-05-22"
     },
     {
       "title": "Growing Diversity of Plant MicroRNAs and MIR-Derived Small RNAs",
@@ -420,7 +452,18 @@
       "journal": "RNA Technologies",
       "doi": "10.1007/978-3-319-55520-1_3",
       "citations": 6,
-      "type": "Book Chapter"
+      "type": "Book Chapter",
+      "publishedOnline": "2017-04-29"
+    },
+    {
+      "title": "Chloroplast genome analysis of resurrection tertiary relict Haberlea rhodopensis highlights genes important for desiccation stress response",
+      "authors": "Zdravka Ivanova, Gaurav Sablok, Evelina Daskalova, Gergana Zahmanova, Elena Apostolova, Galina Yahubyan, Vesselin Baev",
+      "year": 2017,
+      "journal": "Frontiers in Plant Science",
+      "doi": "10.3389/fpls.2017.00204",
+      "citations": 123,
+      "type": "Article",
+      "publishedOnline": "2017-02-20"
     },
     {
       "title": "isomiRs: Increasing evidences of isomiRs complexity in plant stress functional biology",
@@ -429,7 +472,18 @@
       "journal": "Frontiers in Plant Science",
       "doi": "10.3389/fpls.2015.00949",
       "citations": 27,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2015-11-10"
+    },
+    {
+      "title": "ChloroMitoSSRDB 2.00: More genomes, more repeats, unifying SSRs search patterns and on-the-fly repeat detection",
+      "authors": "Gaurav Sablok, G. V. Padma Raju, Suresh B. Mudunuri, Ratna Prabha, Dhananjaya P. Singh, Vesselin Baev, Galina Yahubyan, Peter J. Ralph, Nicola La Porta",
+      "year": 2015,
+      "journal": "Database",
+      "doi": "10.1093/database/bav084",
+      "citations": 27,
+      "type": "Article",
+      "publishedOnline": "2015-09-27"
     },
     {
       "title": "High-temperature effect on genes engaged in DNA methylation and affected by DNA methylation in Arabidopsis",
@@ -441,13 +495,14 @@
       "type": "Article"
     },
     {
-      "title": "ChloroMitoSSRDB 2.00: More genomes, more repeats, unifying SSRs search patterns and on-the-fly repeat detection",
-      "authors": "Gaurav Sablok, G. V. Padma Raju, Suresh B. Mudunuri, Ratna Prabha, Dhananjaya P. Singh, Vesselin Baev, Galina Yahubyan, Peter J. Ralph, Nicola La Porta",
-      "year": 2015,
-      "journal": "Database",
-      "doi": "10.1093/database/bav084",
-      "citations": 27,
-      "type": "Article"
+      "title": "Identification of potato spindle tuber viroid small rna in orobanche ramosa by microarray",
+      "authors": "D. Ivanova, T. Vachev, V. Baev, I. Minkov, M. Gozmanova",
+      "year": 2010,
+      "journal": "Biotechnology and Biotechnological Equipment",
+      "doi": "10.1080/13102818.2010.10817829",
+      "citations": 4,
+      "type": "Article",
+      "publishedOnline": "2014-04-15"
     },
     {
       "title": "Insight into small RNA abundance and expression in high- and low-temperature stress response using deep sequencing in Arabidopsis",
@@ -492,7 +547,8 @@
       "journal": "FEBS Letters",
       "doi": "10.1016/j.febslet.2013.06.047",
       "citations": 60,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2013-07-04"
     },
     {
       "title": "Combinational effect of mutational bias and translational selection for translation efficiency in tomato (Solanum lycopersicum) cv. Micro-Tom",
@@ -531,15 +587,6 @@
       "type": "Article"
     },
     {
-      "title": "Identification of potato spindle tuber viroid small rna in orobanche ramosa by microarray",
-      "authors": "D. Ivanova, T. Vachev, V. Baev, I. Minkov, M. Gozmanova",
-      "year": 2010,
-      "journal": "Biotechnology and Biotechnological Equipment",
-      "doi": "10.1080/13102818.2010.10817829",
-      "citations": 4,
-      "type": "Article"
-    },
-    {
       "title": "Computational identification of novel microRNA homologs in the chimpanzee genome",
       "authors": "Vesselin Baev, Evelina Daskalova, Ivan Minkov",
       "year": 2009,
@@ -564,7 +611,8 @@
       "journal": "RNA",
       "doi": "10.1261/rna.130506",
       "citations": 166,
-      "type": "Article"
+      "type": "Article",
+      "publishedOnline": "2006-08-03"
     },
     {
       "title": "MicroInspector: A web tool for detection of miRNA binding sites in an RNA sequence",
