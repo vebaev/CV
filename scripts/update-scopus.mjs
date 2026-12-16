@@ -7,6 +7,7 @@ const CROSSREF_API_ROOT = "https://api.crossref.org/works";
 const CROSSREF_CONCURRENCY = 1;
 const CROSSREF_REQUEST_DELAY_MS = 250;
 const CROSSREF_RETRY_LIMIT = 4;
+const METADATA_TIMEOUT_MS = 10000;
 const AUTHOR_OVERRIDES = new Map([
   [
     "10.1201/b16675-40",
@@ -57,11 +58,28 @@ function crossrefAuthorName(author) {
   return [given, family].filter(Boolean).join(" ") || literal;
 }
 
-async function crossrefAuthors(doi) {
+function onlinePublicationDate(work) {
+  const parts = work?.["published-online"]?.["date-parts"]?.[0];
+  if (!Array.isArray(parts) || parts.length !== 3 || !parts.every(Number.isInteger)) {
+    return undefined;
+  }
+
+  const [year, month, day] = parts;
+  const iso = `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return undefined;
+
+  const date = new Date(`${iso}T00:00:00Z`);
+  return Number.isFinite(date.getTime()) && date.toISOString().startsWith(iso)
+    ? iso
+    : undefined;
+}
+
+async function crossrefWork(doi) {
   for (let attempt = 0; attempt < CROSSREF_RETRY_LIMIT; attempt += 1) {
     const response = await fetch(
       `${CROSSREF_API_ROOT}/${encodeURIComponent(doi)}`,
       {
+        signal: AbortSignal.timeout(METADATA_TIMEOUT_MS),
         headers: {
           Accept: "application/json",
           "User-Agent":
@@ -72,11 +90,9 @@ async function crossrefAuthors(doi) {
 
     if (response.ok) {
       const payload = await response.json();
-      return Array.isArray(payload.message?.author)
-        ? payload.message.author.map(crossrefAuthorName).filter(Boolean)
-        : [];
+      return payload.message;
     }
-    if (response.status === 404) return [];
+    if (response.status === 404) return undefined;
     if (response.status !== 429) {
       throw new Error(`Crossref request failed (${response.status})`);
     }
@@ -94,6 +110,7 @@ function publisherAuthorName(value) {
 
 async function publisherAuthors(doi) {
   const response = await fetch(`https://doi.org/${doi}`, {
+    signal: AbortSignal.timeout(METADATA_TIMEOUT_MS),
     headers: {
       Accept: "text/html",
       "User-Agent": "Vesselin-Baev-CV/1.0 (mailto:baev@uni-plovdiv.bg)",
@@ -109,29 +126,34 @@ async function publisherAuthors(doi) {
     .map(publisherAuthorName);
 }
 
-async function completeAuthors(publication) {
+async function enrichPublication(publication, previousOnlineDate) {
   if (!publication.doi) return publication;
 
-  const override = AUTHOR_OVERRIDES.get(publication.doi.toLowerCase());
-  if (override) return { ...publication, authors: override };
+  const doi = publication.doi.toLowerCase();
+  const enriched = {
+    ...publication,
+    authors: AUTHOR_OVERRIDES.get(doi) ?? publication.authors,
+    publishedOnline: previousOnlineDate,
+  };
 
   try {
-    const crossref = await crossrefAuthors(publication.doi);
-    const authors = crossref.length
-      ? crossref
-      : await publisherAuthors(publication.doi);
-
-    return authors.length
-      ? { ...publication, authors: authors.join(", ") }
-      : publication;
+    const work = await crossrefWork(doi);
+    enriched.publishedOnline = onlinePublicationDate(work) ?? enriched.publishedOnline;
+    if (!AUTHOR_OVERRIDES.has(doi)) {
+      const crossrefAuthors = Array.isArray(work?.author)
+        ? work.author.map(crossrefAuthorName).filter(Boolean)
+        : [];
+      const authors = crossrefAuthors.length ? crossrefAuthors : await publisherAuthors(doi);
+      if (authors.length) enriched.authors = authors.join(", ");
+    }
   } catch (error) {
     console.warn(
-      `Unable to retrieve the complete author list for ${publication.doi}: ${error.message}`,
+      `Unable to complete publication metadata for ${doi}: ${error.message}`,
     );
-    return publication;
   } finally {
     await sleep(CROSSREF_REQUEST_DELAY_MS);
   }
+  return enriched;
 }
 
 async function mapWithConcurrency(values, concurrency, mapper) {
@@ -225,17 +247,31 @@ const validEntries = entries.filter((entry) => !entry.error);
 const basePublications = validEntries
   .map(normalizePublication)
   .filter((entry) => entry.year > 1900);
+const previous = JSON.parse(await readFile(outputPath, "utf8"));
+const previousOnlineDates = new Map(
+  previous.publications
+    .filter(({ doi, publishedOnline }) => doi && publishedOnline)
+    .map(({ doi, publishedOnline }) => [doi.toLowerCase(), publishedOnline]),
+);
 const publications = await mapWithConcurrency(
   basePublications,
   CROSSREF_CONCURRENCY,
-  completeAuthors,
+  (publication) => enrichPublication(
+    publication,
+    previousOnlineDates.get(publication.doi?.toLowerCase()),
+  ),
 );
+// Year-only keys sort after full dates in the same year. Ties keep Scopus order.
+publications.sort((a, b) => {
+  const left = a.publishedOnline ?? String(a.year);
+  const right = b.publishedOnline ?? String(b.year);
+  return right.localeCompare(left);
+});
 const citationCounts = validEntries
   .filter((entry) => entry["citedby-count"] !== undefined)
   .map((entry) => number(entry["citedby-count"]))
   .sort((a, b) => b - a);
 
-const previous = JSON.parse(await readFile(outputPath, "utf8"));
 const calculatedCitations = citationCounts.reduce((sum, count) => sum + count, 0);
 const calculatedHIndex = citationCounts.filter(
   (citations, index) => citations >= index + 1,

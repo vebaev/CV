@@ -28,8 +28,11 @@ for GitHub Pages.
   document total comes from the same Scopus response.
 - Scopus Search is paginated in batches of 25 records, matching the regular
   developer-key service limit while still retrieving the complete publication
-  list. The updater preserves the API response order for its `-coverDate`
-  query; other sorting options in the Scopus interface may differ.
+  list. The updater requests `-coverDate` for pagination and sorts the displayed
+  records by the verified Crossref `published-online` date. It keeps the last
+  complete date by DOI across missing data and request failures. Year-only
+  records follow dated records in the same year. Equal sort keys retain Scopus
+  order.
 - Personal birth date, gender and street address are not displayed on the
   public page. The user explicitly approved the public contact telephone
   `+359 32 261 560`. The original PDF remains in the static assets but is no

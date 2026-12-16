@@ -1,5 +1,12 @@
 # Agent changelog
 
+## 2026-12-16
+
+- Sorted publications by Crossref online publication date using the existing
+  author metadata request. Retained previously verified DOI dates across failed
+  or incomplete responses and kept year-only entries after dated publications.
+- Added an updater regression test for date ordering, validation and fallback.
+
 ## 2026-10-30
 
 - Added Galaxy Training Network (GTN) to Memberships.
