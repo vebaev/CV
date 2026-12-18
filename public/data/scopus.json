@@ -1,10 +1,10 @@
 {
   "authorId": "12789511400",
-  "updatedAt": "2026-12-17T07:07:27.453Z",
+  "updatedAt": "2026-12-18T06:27:30.016Z",
   "source": "Elsevier Scopus APIs",
   "metrics": {
     "hIndex": 17,
-    "citations": 1326,
+    "citations": 1327,
     "documents": 63
   },
   "publications": [
@@ -202,7 +202,7 @@
       "year": 2024,
       "journal": "Human Reproduction Open",
       "doi": "10.1093/hropen/hoae048",
-      "citations": 29,
+      "citations": 30,
       "type": "Article",
       "publishedOnline": "2024-08-12"
     },
