@@ -1,10 +1,10 @@
 {
   "authorId": "12789511400",
-  "updatedAt": "2026-12-26T07:10:38.495Z",
+  "updatedAt": "2026-12-27T07:01:46.725Z",
   "source": "Elsevier Scopus APIs",
   "metrics": {
     "hIndex": 17,
-    "citations": 1330,
+    "citations": 1332,
     "documents": 63
   },
   "publications": [
@@ -153,7 +153,7 @@
       "year": 2025,
       "journal": "Human Reproduction Open",
       "doi": "10.1093/hropen/hoaf010",
-      "citations": 26,
+      "citations": 27,
       "type": "Article",
       "publishedOnline": "2025-02-24"
     },
@@ -179,7 +179,7 @@
     },
     {
       "title": "An AI-powered knowledge base for scientific abstracts: a case study on environmental DNA (eDNA) in biomonitoring",
-      "authors": "Vesselin Baev, Gana Gecheva",
+      "authors": "Baev V.",
       "year": 2025,
       "journal": "Ecologia Balkanica",
       "doi": "10.69085/eb20252154",
@@ -202,7 +202,7 @@
       "year": 2024,
       "journal": "Human Reproduction Open",
       "doi": "10.1093/hropen/hoae048",
-      "citations": 30,
+      "citations": 31,
       "type": "Article",
       "publishedOnline": "2024-08-12"
     },
