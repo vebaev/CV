@@ -1,13 +1,23 @@
 {
   "authorId": "12789511400",
-  "updatedAt": "2027-01-01T08:04:19.492Z",
+  "updatedAt": "2027-01-02T07:40:14.926Z",
   "source": "Elsevier Scopus APIs",
   "metrics": {
     "hIndex": 17,
-    "citations": 1335,
-    "documents": 63
+    "citations": 1340,
+    "documents": 64
   },
   "publications": [
+    {
+      "title": "Editorial for Special Issue “Bioinformatics Research in Bacterial Genomics, Metagenomics and Metatranscriptomics: 2nd Edition”",
+      "authors": "Vesselin Baev",
+      "year": 2026,
+      "journal": "Current Issues in Molecular Biology",
+      "doi": "10.3390/cimb48121429",
+      "citations": 0,
+      "type": "Editorial",
+      "publishedOnline": "2026-12-18"
+    },
     {
       "title": "Eggsplorer: Galaxy Tool for Interactive Exploration of eggNOG-Mapper Functional Annotations of Bacterial Genomes",
       "authors": "Vesselin Baev",
@@ -44,7 +54,7 @@
       "year": 2026,
       "journal": "Current Issues in Molecular Biology",
       "doi": "10.3390/cimb48080811",
-      "citations": 0,
+      "citations": 1,
       "type": "Article",
       "publishedOnline": "2026-08-11"
     },
@@ -143,7 +153,7 @@
       "year": 2025,
       "journal": "Current Issues in Molecular Biology",
       "doi": "10.3390/cimb47040258",
-      "citations": 5,
+      "citations": 6,
       "type": "Editorial",
       "publishedOnline": "2025-04-08"
     },
@@ -163,7 +173,7 @@
       "year": 2025,
       "journal": "Non Coding RNA",
       "doi": "10.3390/ncrna11010017",
-      "citations": 3,
+      "citations": 4,
       "type": "Article",
       "publishedOnline": "2025-02-14"
     },
@@ -491,7 +501,7 @@
       "year": 2015,
       "journal": "Plant Physiology and Biochemistry",
       "doi": "10.1016/j.plaphy.2014.12.022",
-      "citations": 116,
+      "citations": 117,
       "type": "Article"
     },
     {
@@ -610,7 +620,7 @@
       "year": 2006,
       "journal": "RNA",
       "doi": "10.1261/rna.130506",
-      "citations": 166,
+      "citations": 167,
       "type": "Article",
       "publishedOnline": "2006-08-03"
     },
